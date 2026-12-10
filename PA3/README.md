@@ -11,18 +11,6 @@ An interpreter for a small functional programming language built on the λ-calcu
 | `interpreter_test.py` | Unit tests for parsing, substitution, evaluation, and interpretation |
 | `test.lc` | Example program (factorial, Fibonacci, insertion sort) |
 
-## Setup
-
-macOS/Homebrew Python blocks system-wide `pip install`, so use a virtual environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install lark colorama
-```
-
-(Or use `source setup.sh` from the template.) Run `source .venv/bin/activate` in each new terminal.
-
 ## Usage
 
 Pass an expression or a `.lc` file path:
