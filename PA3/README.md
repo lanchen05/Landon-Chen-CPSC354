@@ -63,8 +63,6 @@ Because `:` binds tighter than application and `hd`/`tl`, `hd 1:2:#` parses as `
 
 ## Evaluation
 
-The interpreter is **lazy (call-by-name)**: it does not reduce under a lambda, and arguments are substituted unevaluated.
-
 | Construct | Rule |
 |---|---|
 | β-reduction | `(\x.e) a --> e[a/x]` (capture-avoiding, fresh names `Var1`, `Var2`, …) |
